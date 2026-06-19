@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "droid-chat",
+    "slug": "droid-chat",
+    "android": {
+      "usesCleartextTraffic": true
+    }
+  }
+}
